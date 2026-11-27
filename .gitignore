@@ -1,0 +1,21 @@
+# Пароли и настройки окружения
+.env
+.env.local
+config/database.php
+
+# Папки с библиотеками (скачиваются отдельно)
+/vendor/
+/node_modules/
+
+# Логи и временные файлы
+*.log
+*.sql
+*.zip
+/cache/
+/tmp/
+
+# Системные файлы Windows и настройки редактора
+Thumbs.db
+Desktop.ini
+.vscode/
+secret.txt
